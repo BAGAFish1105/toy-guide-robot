@@ -1,0 +1,12 @@
+{
+  "shelf_A01": {"route_id": "route_01", "target_node": "shelf_A01", "display_name": "A区货架"},
+  "shelf_B01": {"route_id": "route_02", "target_node": "shelf_B01", "display_name": "B区货架"},
+  "shelf_C01": {"route_id": "route_03", "target_node": "shelf_C01", "display_name": "C区货架"},
+  "shelf_D01": {"route_id": "route_04", "target_node": "shelf_D01", "display_name": "D区货架"},
+  "shelf_E01": {"route_id": "route_05", "target_node": "shelf_E01", "display_name": "E区货架"},
+  "shelf_F01": {"route_id": "route_06", "target_node": "shelf_F01", "display_name": "F区货架"},
+  "shelf_G01": {"route_id": "route_07", "target_node": "shelf_G01", "display_name": "G区货架"},
+  "shelf_H01": {"route_id": "route_08", "target_node": "shelf_H01", "display_name": "H区货架"},
+  "shelf_I01": {"route_id": "route_09", "target_node": "shelf_I01", "display_name": "I区货架"},
+  "shelf_J01": {"route_id": "route_10", "target_node": "shelf_J01", "display_name": "J区货架"}
+}
